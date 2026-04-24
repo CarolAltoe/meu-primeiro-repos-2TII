@@ -1,0 +1,9 @@
+ATIVIDADE 17-04
+- criar uma nova branch a partir da master
+- adicionar alguma alteração (arquivo novo, estilização, código novo, etc.)
+- a cada item/funcionalidade -> um commit 
+
+ATIVIDADE 24-04 
+- fazer o merge da branch criada na aula anterior com a branch master 
+- quem não tem uma branch para fazer o merge, criar nova de acordo com as instruções da aula passada
+- COMANDOS DE APOIO NO AVA :)
