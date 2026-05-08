@@ -1,0 +1,4 @@
+ATIVIDADE
+- criar uma nova branch a partir da master
+- adicionar alguma alteração (arquivo novo, estilização, código novo, etc.)
+- a cada item/funcionalidade -> um commit 
